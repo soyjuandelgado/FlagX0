@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="uuid_id" version="2.0">
+    <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+        <dc:identifier opf:scheme="calibre" id="calibre_id">4</dc:identifier>
+        <dc:identifier opf:scheme="uuid" id="uuid_id">67a0d563-db30-4e28-9ca6-ec47e92792cb</dc:identifier>
+        <dc:title>Guía completa de DESARROLLO FULL STACK con .NET</dc:title>
+        <dc:creator opf:file-as="Abad Andréu, Iván" opf:role="aut">Iván Abad Andréu</dc:creator>
+        <dc:contributor opf:file-as="calibre" opf:role="bkp">calibre (7.7.0) [https://calibre-ebook.com]</dc:contributor>
+        <dc:date>0101-01-01T00:00:00+00:00</dc:date>
+        <dc:publisher>NetMentor.es</dc:publisher>
+        <dc:language>spa</dc:language>
+        <dc:subject>programación</dc:subject>
+        <dc:subject>C#</dc:subject>
+        <dc:subject>porogramación</dc:subject>
+        <dc:subject>.NET</dc:subject>
+        <dc:subject>full</dc:subject>
+        <dc:subject>stack</dc:subject>
+        <dc:subject>con</dc:subject>
+        <meta name="calibre:rating" content="10"/>
+        <meta name="calibre:timestamp" content="2024-04-04T09:52:21.421463+00:00"/>
+        <meta name="calibre:title_sort" content="Guía completa de DESARROLLO FULL STACK con .NET"/>
+    </metadata>
+    <guide>
+        <reference type="cover" title="Cover" href="Guía completa de DESARROLLO FULL STACK con .NET - Iván Abad Andréu.jpg"/>
+    </guide>
+</package>
