@@ -18,7 +18,10 @@ namespace FlagX0.Web.Controllers
 
         public IActionResult Example(string text)
         {
-            return View("index", new IndexViewModel()) ;
+            return View("index", new IndexViewModel()
+            {
+                Content = text
+            });
         }
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]

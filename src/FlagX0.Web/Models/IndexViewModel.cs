@@ -2,5 +2,6 @@
 {
     public class IndexViewModel
     {
+        public string Content { get; set; } = "user";
     }
 }
